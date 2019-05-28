@@ -1,1 +1,1 @@
-Welcome to the KindleNotes2HTML wiki!
+我其实并不想写wiki，但不会删除。谁知道怎么搞。
